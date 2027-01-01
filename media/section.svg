@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2520" height="1080" viewBox="0 0 840 360">
+ <defs><pattern id="rc" patternUnits="userSpaceOnUse" width="64" height="64"><path d="M-4 4L4 -4M0 64L64 0M60 68L68 60M3 64L64 3M6 64L64 6" stroke="#aaa" stroke-width=".7"/></pattern>
+ <pattern id="wood" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M0 5L5 0" stroke="#e1af7d" stroke-width=".85"/></pattern></defs>
+ <style>path,rect,circle{fill:none;stroke:#cbc9c4;stroke-width:1.05}.cut{fill:url(#rc);stroke:#ebe9e4;stroke-width:1.65}.thin{stroke:#999894;stroke-width:.77}.dim{stroke:#a7a6a1;stroke-width:.8}.wood{fill:url(#wood);stroke:#e1af7d;stroke-width:1.35}text{fill:#cdcbc5;font:14px Arial,sans-serif;text-anchor:middle}.room{font-size:18px;fill:#eee}.tag{fill:#e6b480;font-size:18px}</style><g transform="translate(38 14)">
+<path class="cut" d="M38 46H709V105H661V57H270V85H240V57H57V104H38ZM38 250H709V262H38Z"/>
+<path class="thin" d="M240 46L270 85M270 46L240 85M661 46L709 105M709 46L661 105M38 46L57 104M57 46L38 104"/>
+<path d="M38 104V250M57 57V248H688V105M57 85H226V57M57 87H226M180 86V248M273 57V248M273 105H661M273 107H641M640 57V104M644 57V104M651 57V104M654 57V104M680 106V248M685 106V248M692 106V249M707 106V249"/>
+<path class="thin" d="M275 58H651M632 58V90H640M632 66H640M679 110H692M679 242H692M676 106V248M277 107V248M57 246H688"/>
+<path class="wood" d="M642 104H670V106H642ZM224 84H282V86H224Z"/>
+<path d="M57 183H134V186H57M102 186V248M134 186V248M63 183V172C63 163 74 163 74 172V175M61 181H65"/>
+<path class="thin" d="M59 188H100V245H59ZM105 188H132V202H105ZM105 204H132V245H105ZM183 87V247M200 87V247M204 87V247M224 87V247M228 87V247M269 87V247M185 130H199V144H185ZM185 149H199V159H185ZM185 162H199V171H185ZM185 176H199V192H185ZM185 193H199V201H185Z"/>
+<path class="wood" d="M180 109H273V111H180ZM204 144H273V146H204ZM204 179H273V181H204ZM180 213H273V215H180Z"/>
+<path class="dim" d="M23 85H55M23 248H55M27 85V248M24 88L30 82M24 251L30 245M713 105H741M713 248H741M737 105V248M734 108L740 102M734 251L740 245M57 265V299M688 265V299M57 291H688M54 294L60 288M685 294L691 288"/>
+<text transform="translate(18 167) rotate(-90)">2,150</text><text transform="translate(756 177) rotate(-90)">1,870</text><text x="372" y="284">8,400</text>
+<text class="room" x="118" y="144">Kitchen</text><text class="room" x="451" y="181">Dining</text>
+<path class="thin" d="M255 69V24H323"/><text x="360" y="28">RC beam</text>
+<circle cx="653" cy="104" r="29" style="stroke:#e6b480;stroke-width:1.6;stroke-dasharray:6 4"/><path d="M632 125L601 156H573" style="stroke:#e6b480"/><text class="tag" x="559" y="162">A</text></g></svg>

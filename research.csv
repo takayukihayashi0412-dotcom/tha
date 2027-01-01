@@ -1,0 +1,20 @@
+﻿Series,Year / age,Value,Unit,Status,Source
+Japan condominium stock,2015,6223000,units,Estimate,https://www.mlit.go.jp/jutakukentiku/house/content/001903886.pdf
+Japan condominium stock,2020,6744000,units,Estimate,https://www.mlit.go.jp/jutakukentiku/house/content/001903886.pdf
+Japan condominium stock,2025,7236000,units,Estimate,https://www.mlit.go.jp/jutakukentiku/house/content/001903886.pdf
+Japan condominiums aged 40+,2015,533000,units,Estimate,https://www.mlit.go.jp/jutakukentiku/house/content/001903887.pdf
+Japan condominiums aged 40+,2025,1588000,units,Estimate,https://www.mlit.go.jp/jutakukentiku/house/content/001903887.pdf
+Japan condominiums aged 40+,2035,3131000,units,Projection,https://www.mlit.go.jp/jutakukentiku/house/content/001903887.pdf
+Japan condominiums aged 40+,2045,5036000,units,Projection,https://www.mlit.go.jp/jutakukentiku/house/content/001903887.pdf
+Over 100 years remaining,50–59,144,buildings,BCJ sample,https://www.bcj.or.jp/upload/research/01_annual-report202604.pdf#page=3
+Assessed,50–59,197,buildings,BCJ sample,https://www.bcj.or.jp/upload/research/01_annual-report202604.pdf#page=3
+Over 100 years remaining,60–69,94,buildings,BCJ sample,https://www.bcj.or.jp/upload/research/01_annual-report202604.pdf#page=3
+Assessed,60–69,124,buildings,BCJ sample,https://www.bcj.or.jp/upload/research/01_annual-report202604.pdf#page=3
+Over 100 years remaining,70–99,1,buildings,BCJ sample,https://www.bcj.or.jp/upload/research/01_annual-report202604.pdf#page=3
+Assessed,70–99,6,buildings,BCJ sample,https://www.bcj.or.jp/upload/research/01_annual-report202604.pdf#page=3
+Demolition waste,2025,7,m³,Approximate,THa / 第43回住まいのリフォームコンクール 応募用紙
+Floor area,2025,79.95,m²,Project record,THa
+Volume per floor area,2025,88,L/m²,Derived,THa
+Komaki full strip-out,2025,15,m³,Estimate,Howa · Komaki strip-out estimate (2025)
+Komaki area,2025,77,m²,Published area,Howa · Komaki strip-out estimate (2025)
+Difference relative to Komaki estimate,2025,53.3,%,Approximate,(1 - 7/15) × 100

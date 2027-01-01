@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1590" height="1080" viewBox="-311 -327 2332 1584">
+<title>Detail A — lighting ledge at window</title>
+<defs>
+<clipPath id="disc"><circle cx="855" cy="465" r="712"/></clipPath>
+<pattern id="hatch" patternUnits="userSpaceOnUse" width="23" height="23" patternTransform="rotate(40)"><path stroke="#d6a372" stroke-width="3.4" d="M10 0V23"/></pattern>
+<g id="rail" fill="none" stroke="#e6e5e0" stroke-width="4">
+<path d="M-21 457V487M21 457V487M-21 466H21M-13 487V494H13V487M-7 494V511H7V494M0 511V534M0 442V487"/>
+</g>
+</defs>
+<g transform="translate(1710 0) scale(-1 1)" id="geometry" clip-path="url(#disc)" stroke="#deddd9" stroke-width="5" fill="none" stroke-linejoin="miter">
+<path id="slab" d="M142 487L235 250H436M142 487H400V457H436V250H944V-310M235 487V428H400V457M436 250L996 -310M450 250L1010 -310M464 250L1024 -310"/>
+<path id="frame" d="M235 487V1300M317 487V1300M400 487V1300M471 457V1300M400 516H471"/>
+<path id="existing" d="M436 312H1094M436 428H1209M436 457H1239M1094 -310V428M1209 -310V487M1239 -310V487M1209 457L1239 487"/>
+<path id="channel" d="M1107 346H1099V415H1204V346H1196M1094 428L1209 416" stroke-width="6"/>
+<path id="lining" d="M471 487H774" stroke-width="6"/>
+<use href="#rail" x="542"/><use href="#rail" x="684"/>
+<path id="ledge" d="M774 487H1239V499H1274V487H1475V536H774Z" fill="url(#hatch)" stroke="#e3b181" stroke-width="6"/>
+<path id="strip" d="M1242 479H1271V496H1242Z" fill="#ffcd8a" stroke="none"/>
+</g>
+<circle cx="855" cy="465" r="712" stroke="#b9b8b2" stroke-width="4" fill="none"/>
+<g transform="translate(1710 0) scale(-1 1)" fill="none" stroke="#b8b7b1" stroke-width="3.5">
+<path d="M471 822H755M755 592V848M542 592V713M684 592V713M471 697H755M457 836L485 808M741 836L769 808"/>
+<path d="M1239 366H1475V411M1226 379L1252 353M1462 379L1488 353"/>
+<path d="M1224 195L1340 17H1900M1258 501L1411 749H1890M960 535L1190 959H1890M735 485L798 375H840M542 544L345 725H-200M684 544L650 575H508.26"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="57" fill="#d0ceca" text-anchor="middle">
+<text x="353" y="337">100</text>
+<text x="1204" y="673" font-size="44">30</text><text x="1097" y="673" font-size="44">60</text><text x="990" y="673" font-size="44">30</text>
+<text x="1097" y="790">120</text>
+<text x="755" y="394">PB 12.5</text>
+<text x="0" y="-18">Bulkhead</text><text x="-10" y="715">LED strip</text>
+<text x="30" y="923">Blockboard 21</text>
+<text x="1731" y="693">Twin tracks</text>
+<text x="34" y="-86" fill="#e6b480" font-size="78">A</text>
+</g></svg>

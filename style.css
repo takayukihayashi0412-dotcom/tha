@@ -119,3 +119,46 @@ html[lang=en] .heading p{font-size:13px}#prev,#next{font-size:21px}
 .triptych .addition{fill:#dbb485;stroke:none}
 .triptych figcaption{text-align:center;color:#ddd;margin:0;font-size:14px}
 @media(max-width:740px){.triptych{grid-template-columns:1fr;gap:32px;max-width:340px;margin:auto}.legendline{flex-direction:column;align-items:center}.concept{margin:36px 0 52px}.triptych figcaption{font-size:13px}}
+.subtitle{font:400 clamp(14px,1.21vw,21px)/1.48 Arial,sans-serif;color:#bcbab6;max-width:23em;margin:1.4em 0 1.2em;text-wrap:balance}
+#jp h2 span{display:block;color:#bbb;font:400 clamp(13px,1.1vw,18px)/1.8 "Noto Sans CJK JP",sans-serif;margin-top:1.15em}
+#jp h2{position:sticky;top:112px;align-self:start}
+#jp a,.intro a{color:var(--accent)}
+.intro p+p{margin-top:1.1em}
+#construction .detail{max-width:1080px}
+.craft{display:grid;grid-template-columns:1fr 1fr;gap:6vw;max-width:1100px;margin:4vw auto;color:#c8c8c5;font-size:16px}
+.more{margin-top:4vw;color:#bbb}
+
+
+
+
+
+#epilogue .seq1{max-width:none}
+#epilogue .intro p:last-child{color:#f0eee9}
+#sources .essay:first-child{margin:0;border:none;padding:0}
+#sources details{margin-top:22px;color:#bbb}
+#sources details p{font:14px/2 "Noto Sans CJK JP",sans-serif;margin-top:16px}
+#references a,#references small{display:block;color:#bbb;padding:14px 0;border-bottom:var(--rule);font-size:13px;line-height:1.6}
+#references a:hover{color:white}
+#waste figcaption{font:12px/1.5 Arial,sans-serif;border:none;padding:0;color:#aaa}
+#sources,#jp,#contact,#references{scroll-margin-top:12px}
+article{display:flex;align-items:safe center;overflow:auto;overscroll-behavior:contain}
+article img{flex:none;max-width:none;display:block}
+dialog button:focus-visible,.pic:focus-visible{outline:1px solid var(--accent)}
+@media(max-width:800px){#jp h2{position:static}.craft{display:block;font-size:15px;margin:8vw auto}.craft p+p{margin-top:1em}.subtitle{font-size:15px;margin:.8em 0}.more{margin-top:10vw}}
+@media(max-width:720px){#construction>.seq3 figure:first-child{width:70%}.heading h1 br{display:none}.heading h1 br:after{content:' '}.heading h1 i{margin-left:0}.heading h1{font-size:clamp(26px,7.8vw,50px)!important}.subtitle{max-width:26em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:720px){.heading h1{word-spacing:.025em}.heading h1 br{display:none}}
+@media(max-width:355px){html[lang=en] .heading p{gap:10px;font-size:12px}.heading p span{padding-left:10px}}
+article img{cursor:zoom-in}
+article img[style*="width"]{user-select:none}
+
+.tech{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4vw;max-width:1140px;margin:clamp(42px,6vw,96px) auto 0;padding-top:clamp(18px,3vw,46px);border-top:var(--rule)}
+.tech .pic{aspect-ratio:100/43;display:flex;align-items:center;justify-content:center}
+.tech img{height:auto;width:100%;display:block}
+.tech figcaption{font:12px/1.5 Arial,sans-serif;color:#aaa;letter-spacing:.035em;margin-top:14px}
+.drawingNote{max-width:1140px;margin:18px auto 0;font:12px/1.5 Arial,sans-serif;color:#949494;letter-spacing:.025em}
+@media(max-width:720px){.tech{column-gap:3vw}.tech figcaption{font-size:11px;letter-spacing:0;margin-top:10px}.drawingNote{font-size:11px;margin-top:12px}}
+.tech{grid-template-columns:minmax(0,840fr) minmax(0,530fr);column-gap:2vw}
+.tech .pic{aspect-ratio:auto}
+.tech figure:last-child figcaption{text-align:center}
+@media(max-width:720px){.tech figcaption{font-size:10px}}
