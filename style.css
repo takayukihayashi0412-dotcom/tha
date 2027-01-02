@@ -162,3 +162,8 @@ article img[style*="width"]{user-select:none}
 .tech .pic{aspect-ratio:auto}
 .tech figure:last-child figcaption{text-align:center}
 @media(max-width:720px){.tech figcaption{font-size:10px}}
+
+#film{width:min(100%,1180px,132vh);margin:clamp(56px,8vw,144px) auto 0;scroll-margin-top:3rem}
+#film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+#film figcaption{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;line-height:1.5}
+@media(max-width:480px){#film figcaption{font-size:11px;letter-spacing:0}}
